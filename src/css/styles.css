@@ -12,6 +12,17 @@
 
 }
 
+html {
+
+    scrollbar-width: none;
+
+    &::-webkit-scrollbar {
+
+        display: none;
+
+    }
+}
+
 #container {
 
     background-image: url('../images/background-mobile.png');

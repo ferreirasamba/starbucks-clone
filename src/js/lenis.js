@@ -1,3 +1,5 @@
+gsap.registerPlugin(ScrollTrigger);
+
 const lenisScroll = new Lenis({
     lerp: 0.1,
     wheelMultiplier: 2,
@@ -6,11 +8,12 @@ const lenisScroll = new Lenis({
     anchors: true
 });
 
-function update(time){
+lenisScroll.on('scroll', ScrollTrigger.update);
 
-    lenisScroll.raf(time);
-    window.requestAnimationFrame(update);
+gsap.ticker.add((time) => {
 
-}
+    lenisScroll.raf(time * 1000);
 
-requestAnimationFrame(update);
+});
+
+gsap.ticker.lagSmoothing(0);

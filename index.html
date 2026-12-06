@@ -1,16 +1,33 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="pt-br">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Starbucks</title>
-    <link type="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="src/css/styles.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.3.1/css/all.min.css">
 </head>
 <body>
     <header>
-        
+        <nav class="navbar">
+            <img
+                class="logo"
+                src="src/images/logo-starbucks.png"
+                alt="Logo Starbucks"
+            >
+
+            <button class="btn btn-mobile" aria-label="Abrir menu" aria-expanded="false"><i class="fa-solid fa-bars"></i></button>
+
+            <ul id="nav-links">
+                <li><a href="#home">Home</a></li>
+                <li><a href="#trending">Em alta</a></li>
+                <li><a href="#about">Sobre nós</a></li>
+                <li><a href="#products">Novidades</a></li>
+            </ul>
+            <a href="#" class="btn btn-default">Contatar</a>
+        </nav>
     </header>
 
-    <script src="script.js"></script>
+    <script src="src/js/script.js"></script>
 </body>
 </html>
